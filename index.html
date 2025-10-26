@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ClauseIQ Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>ClauseIQ: Smarter Contracts Start Here</h1>
+  <button onclick="showSetup()">Start Demo</button>
+
+  <div id="setup" style="display:none;">
+    <h2>Deal Setup</h2>
+    <label>Contract Type:
+      <select id="contractType">
+        <option value="NDA">NDA</option>
+        <option value="Service Agreement">Service Agreement</option>
+      </select>
+    </label>
+    <label>Time Pressure:
+      <input type="range" id="timePressure" min="0" max="100" />
+    </label>
+    <label>Trust Level:
+      <select id="trustLevel">
+        <option value="New">New Relationship</option>
+        <option value="Established">Established Partner</option>
+        <option value="Disputed">Past Disputes</option>
+      </select>
+    </label>
+    <label>Deal Value ($CAD):
+      <input type="number" id="dealValue" />
+    </label>
+    <label>Risk Appetite:
+      <input type="range" id="riskAppetite" min="0" max="100" />
+    </label>
+    <button onclick="goToLeverage()">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
